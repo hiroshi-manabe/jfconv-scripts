@@ -5,12 +5,19 @@ How To Use
 ----------
 
 
-First, you need to download language models for simplified and traditional Chinese.
+Download the **recommended pruned models** from the
+[models-v2 release](https://github.com/hiroshi-manabe/jfconv-scripts/releases/tag/models-v2)
+and place both files next to the conversion scripts.
 
-[fanti.bin](https://drive.google.com/file/d/18lF4lrxtWFACRJdEiZDkBIokoKmJQQfM/view)
+- [fanti.bin](https://github.com/hiroshi-manabe/jfconv-scripts/releases/download/models-v2/fanti.bin) for Traditional Chinese output
+- [jianti.bin](https://github.com/hiroshi-manabe/jfconv-scripts/releases/download/models-v2/jianti.bin) for Simplified Chinese output
+- [SHA256SUMS](https://github.com/hiroshi-manabe/jfconv-scripts/releases/download/models-v2/SHA256SUMS) to verify the downloads with `shasum -a 256 -c SHA256SUMS`
 
-[jianti.bin](https://drive.google.com/file/d/1Mj-7-8ib1AIt8pPPLCayLJPhqKxJ9XXH/view)
+The pruned models are about 26% smaller combined. The original models remain
+available on Google Drive:
 
+- [Original fanti.bin](https://drive.google.com/file/d/18lF4lrxtWFACRJdEiZDkBIokoKmJQQfM/view)
+- [Original jianti.bin](https://drive.google.com/file/d/1Mj-7-8ib1AIt8pPPLCayLJPhqKxJ9XXH/view)
 
 Alternately, you can build your own language models.
 

@@ -6,19 +6,22 @@ How To Use
 
 
 Download the **recommended pruned models** from the
-[models-v3 release](https://github.com/hiroshi-manabe/jfconv-scripts/releases/tag/models-v3)
+[models-v4 release](https://github.com/hiroshi-manabe/jfconv-scripts/releases/tag/models-v4)
 and place both files next to the conversion scripts.
 
-- [fanti.bin](https://github.com/hiroshi-manabe/jfconv-scripts/releases/download/models-v3/fanti.bin) for Traditional Chinese output
-- [jianti.bin](https://github.com/hiroshi-manabe/jfconv-scripts/releases/download/models-v3/jianti.bin) for Simplified Chinese output
-- [SHA256SUMS](https://github.com/hiroshi-manabe/jfconv-scripts/releases/download/models-v3/SHA256SUMS) to verify the downloads with `shasum -a 256 -c SHA256SUMS`
+- [fanti.bin](https://github.com/hiroshi-manabe/jfconv-scripts/releases/download/models-v4/fanti.bin) for Traditional Chinese output
+- [jianti.bin](https://github.com/hiroshi-manabe/jfconv-scripts/releases/download/models-v4/jianti.bin) for Simplified Chinese output
+- [SHA256SUMS](https://github.com/hiroshi-manabe/jfconv-scripts/releases/download/models-v4/SHA256SUMS) to verify the downloads with `shasum -a 256 -c SHA256SUMS`
 
-These are the pruned models used by the hosted converter. For older versions,
-see the [models-v2 release](https://github.com/hiroshi-manabe/jfconv-scripts/releases/tag/models-v2)
-or download the original unpruned models from Google Drive:
+These are the pruned models used by the hosted converter.
 
-- [Original fanti.bin](https://drive.google.com/file/d/18lF4lrxtWFACRJdEiZDkBIokoKmJQQfM/view)
-- [Original jianti.bin](https://drive.google.com/file/d/1Mj-7-8ib1AIt8pPPLCayLJPhqKxJ9XXH/view)
+### Older versions
+
+- [models-v3 release](https://github.com/hiroshi-manabe/jfconv-scripts/releases/tag/models-v3) ([fanti.bin](https://github.com/hiroshi-manabe/jfconv-scripts/releases/download/models-v3/fanti.bin), [jianti.bin](https://github.com/hiroshi-manabe/jfconv-scripts/releases/download/models-v3/jianti.bin), [SHA256SUMS](https://github.com/hiroshi-manabe/jfconv-scripts/releases/download/models-v3/SHA256SUMS))
+- [models-v2 release](https://github.com/hiroshi-manabe/jfconv-scripts/releases/tag/models-v2)
+
+- [Original unpruned fanti.bin on Google Drive](https://drive.google.com/file/d/18lF4lrxtWFACRJdEiZDkBIokoKmJQQfM/view)
+- [Original unpruned jianti.bin on Google Drive](https://drive.google.com/file/d/1Mj-7-8ib1AIt8pPPLCayLJPhqKxJ9XXH/view)
 
 ### Train and prune your own models
 
